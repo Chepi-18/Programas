@@ -76,5 +76,18 @@ class Cola:
         self.fondo = None
         print("La ruleta quedo vacia")
 
-    def Personal(self):
-        
+    def mayor_menor(self) -> None:
+        if self.vacia():
+            print("La cola está vacía")
+            return
+        q = self.raiz
+        mayor = q.info
+        menor = q.info
+        while q is not None:
+            if q.info > mayor:
+                mayor = q.info
+            if q.info < menor:
+                menor = q.info
+            q = q.sig
+
+        print(f"El elemento mayor es {mayor} y el menor es {menor}")
