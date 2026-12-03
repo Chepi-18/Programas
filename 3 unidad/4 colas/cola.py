@@ -69,7 +69,7 @@ class Cola:
         print(f"La cola tiene {contador} de elementos")
 
     def vaciar(self):
-        if self.vacia:
+        if self.vacia():
             print("la cola ya esta vacia")
             return
         self.raiz = None
