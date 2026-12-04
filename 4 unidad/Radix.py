@@ -32,7 +32,7 @@ def radix_sort(lista_numeros):
 
 
 # Ejemplo del diagrama
-datos_ejemplo = [11, 34, 90, 30, 37, 82]
+datos_ejemplo = [-1, 34, 90, 30, 37, 82]
 print("Lista original:", datos_ejemplo)
 
 lista_ordenada = radix_sort(datos_ejemplo)
